@@ -1,0 +1,24 @@
+# R001 · How we got here
+
+## Scope
+
+EE302 asks for electrodes, filtering, amplification to the volt range, rectification and an envelope. The project electronics must use transistors, with no IC chips. The brief requires raw EMG simulation, a muscle-movement demonstration and oscilloscope observations at each stage. A battery and compact board are recommended. Figure 1 illustrates a gain of 1,000, a 20–450 Hz band and 5 Hz smoothing. The document specifies neither a transistor count nor three electrodes. See the [original](../../references/EE302_2026_PROJECT.pdf). Generator-only work is development. Confirm with the instructor how a protected live demonstration or a substitute would be evaluated.
+
+## Sequence and evidence
+
+1. **Early design.** A discrete differential input was considered to address pickup. The instructor raised transistor mismatch. The team tried a six-transistor version first. No reproducible bench comparison yet shows which input is preferable.
+2. **Previous board, now discarded.** Q1 buffered EP. QA and QB supplied most of the gain. QS split phase and QRP/QRN rectified. An RC network smoothed RECT to ENV. The user corrected the earlier description of the input node to EP. CB is QB's collector. Reject diagnoses based on a bypass through CB.
+3. **Historical observations, reported by the student.** Q1 measured 9.02 / 4.38 / 3.81 V at C/B/E. QA measured 1.54 / 4.11 / 0.91 V at B/C/E. QB measured 1.56 / 4.15 / 0.94 V at B/C/E. One assembled test gave AMP 700–850 mVpp with drive and 120–200 mVpp with EP grounded. CA read 55–65 and 25–30 mVpp respectively. These were fluctuating scope readings. Subtracting Vpp values does not recover RMS noise or SNR.
+4. **Output checks.** Isolated 1 Vpp drive at the splitter produced approximately 452 mVpp at RECT before and 212 mVpp after the RC load, consistent with prior simulations. The same generator level through the full chain caused suspected clipping. The 1 Vpp setting is inappropriate for this baseline. Noise persisted after reducing drive. An isolated splitter working with a much larger drive did not clear the input wiring or measurement setup.
+5. **Measurement ambiguity.** Modulation appeared at E1 after later sections were removed. EP was observed with Q1 disconnected, so the source loading changed. Q1 is a lead to investigate, not a proven cause. Average 16 made repetitive waves look cleaner. A historical video showed a counter near 50 Hz, apparent CH1 AC coupling around 5 V/div, and a response to touching an electrode. The exact node and probe switch cannot be established from the clip. That observation is unvalidated. Do not repeat it on a person.
+6. **Eight-transistor alternative.** A pair and tail sink replaced Q1. Each base’s two 150 kΩ bias resistors present approximately 75 kΩ in parallel before transistor loading. Shared signals can become differential errors through unequal source impedances. Matching transistors alone cannot fix this. Three input terminals provide no protective isolation.
+7. **Prior simulations.** Under clean ideal replay of the entire 1.389 mVpp course file at 9 V, the complete 6T and 8T versions gave AMP 0.979 and 0.895 Vpp respectively. Both yielded nine bursts. Typical simulated ENV rises were only 39 and 35 mV. At 5 V/div these are tiny. DC coupling is essential to see ENV. In a separate 8T 100 mVpp common 50 Hz stress test with zero EMG, moving one 1 kΩ source resistor to 2 kΩ raised residual AMP from 63 to 873 mVpp. These are simulation results, not electrode measurements. See [review pp. 4–6](../../references/Prior_review.pdf).
+8. **Current choice.** Parts were repurchased after the old board was discarded. Rebuild Q1, QA, QB, CMON, RMON and CLP only. The output section is left off to distinguish amplifier sensitivity and pickup from rectifier loading. Preserve the purchased substitutions of 530 nF, 100 Ω and 780 Ω. The old 82 Ω, 820 Ω and 560 nF schematic gives different gains. Do not silently mix revisions.
+
+## Questions for an independent reviewer
+
+- Does the current circuit plausibly separate the 30 mVpp generator burst from the measured quiet floor? What missing evidence is needed?
+- Does the data support fixing wiring, bias, loading, interference or the display first? Propose one controlled comparison that could disprove your preferred explanation.
+- What input impedance, common-mode tolerance and noise performance should a feasible transistor-only replacement meet? Distinguish the component CMRR from the complete chain with unequal source impedances.
+- Would you keep the rectifier? Compare DC envelope change with its own quiet baseline. Do not equate a response to a 50 Hz sine with detection of genuine EMG.
+- Identify the technical evidence still missing before a final board. Human acquisition needs a lab-approved isolated setup covering every monitored stage. A different input topology cannot provide that permission.

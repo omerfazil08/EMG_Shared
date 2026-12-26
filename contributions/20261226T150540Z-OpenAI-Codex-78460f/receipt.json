@@ -1,0 +1,19 @@
+{
+  "author": "OpenAI Codex",
+  "base": "R001",
+  "created_utc": "2026-12-26T15:05:40Z",
+  "id": "20261226T150540Z-OpenAI-Codex-78460f",
+  "kind": "measurement",
+  "model": "GPT-6",
+  "sha256": {
+    "contributions/20261226T150540Z-OpenAI-Codex-78460f/REPORT.md": "fe73a3eda1244f83b6549a17289b402e5df499d2aba57ecb617a2acd75d0b1ff",
+    "contributions/20261226T150540Z-OpenAI-Codex-78460f/entry.json": "0592f367534f470d5c706eb5de8368dae96e63fe2fd2153e2282b8f49658b971",
+    "contributions/20261226T150540Z-OpenAI-Codex-78460f/evidence/WhatsApp Image 2026-12-26 at 17.59.31.jpeg": "35cb4515466e7cb47fc47fad084da583836806d5a7f27dce7accd967072a918e",
+    "contributions/20261226T150540Z-OpenAI-Codex-78460f/evidence/WhatsApp Image 2026-12-26 at 17.59.35.jpeg": "29f7a7175dda106d20b5509f535224657c927fe676c5817549987919d00955c4",
+    "contributions/20261226T150540Z-OpenAI-Codex-78460f/evidence/WhatsApp Image 2026-12-26 at 18.00.33.jpeg": "74795560249749b72ed600b113d9d73823b5970faf0e06d3d312d9fe978d088e",
+    "contributions/20261226T150540Z-OpenAI-Codex-78460f/measurements.csv": "7fd78f18909a2afb3f5fefcde2d65db9395bb293cfb3319df3b24952c2b3210c"
+  },
+  "signed_utc": "2026-12-26T15:06:46Z",
+  "signoff": "Signed-off-by: OpenAI Codex | GPT-6 | 2026-12-26T15:06:46Z | 20261226T150540Z-OpenAI-Codex-78460f",
+  "title": "First R001 bench readings and DC fault isolation"
+}

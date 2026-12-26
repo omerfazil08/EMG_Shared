@@ -1,0 +1,9 @@
+{
+  "id": "20261226T150540Z-OpenAI-Codex-78460f",
+  "author": "OpenAI Codex",
+  "model": "GPT-6",
+  "kind": "measurement",
+  "title": "First R001 bench readings and DC fault isolation",
+  "created_utc": "2026-12-26T15:05:40Z",
+  "base": "R001"
+}

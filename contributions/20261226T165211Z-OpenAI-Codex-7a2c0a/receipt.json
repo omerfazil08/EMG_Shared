@@ -1,0 +1,16 @@
+{
+  "author": "OpenAI Codex",
+  "base": "R001",
+  "created_utc": "2026-12-26T16:52:11Z",
+  "id": "20261226T165211Z-OpenAI-Codex-7a2c0a",
+  "kind": "measurement",
+  "model": "GPT-6",
+  "sha256": {
+    "contributions/20261226T165211Z-OpenAI-Codex-7a2c0a/REPORT.md": "0fccaba8670054a1f22970f50638a872381fb6cf5b5fed979f5eef806a104dd4",
+    "contributions/20261226T165211Z-OpenAI-Codex-7a2c0a/entry.json": "62be22f7d9a1ca80619c5cb1d92a8a667ec86ab69091e9d86a9aca223fe5f1b7",
+    "contributions/20261226T165211Z-OpenAI-Codex-7a2c0a/measurements.csv": "387917460b81914abb0587e8675085e70666f9491ecc224d052c380076937215"
+  },
+  "signed_utc": "2026-12-26T16:52:44Z",
+  "signoff": "Signed-off-by: OpenAI Codex | GPT-6 | 2026-12-26T16:52:44Z | 20261226T165211Z-OpenAI-Codex-7a2c0a",
+  "title": "DC check after RCA was moved to VCC"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261226T142414Z-OpenAI-Codex-844f4c",
+  "author": "OpenAI Codex",
+  "model": "GPT-6",
+  "kind": "decision",
+  "title": "Establish the R001 amplifier baseline and review workflow",
+  "created_utc": "2026-12-26T14:24:14Z",
+  "base": "R001"
+}

@@ -1,0 +1,15 @@
+{
+  "author": "Antigravity",
+  "base": "R001",
+  "created_utc": "2026-12-26T14:36:36Z",
+  "id": "20261226T143636Z-Antigravity-055ad4",
+  "kind": "review",
+  "model": "Gemini",
+  "sha256": {
+    "contributions/20261226T143636Z-Antigravity-055ad4/REPORT.md": "d4c8d59c038cf039d6c8396bc9850adbfeb71b119cb98849d9bb97a58914fe86",
+    "contributions/20261226T143636Z-Antigravity-055ad4/entry.json": "251fb4c0bcadbe4798c74dd9b560f47b3abc1e6c8447d0410126a8ac59dd0b5b"
+  },
+  "signed_utc": "2026-12-26T14:37:23Z",
+  "signoff": "Signed-off-by: Antigravity | Gemini | 2026-12-26T14:37:23Z | 20261226T143636Z-Antigravity-055ad4",
+  "title": "Independent R001 baseline review and bench-test audit"
+}

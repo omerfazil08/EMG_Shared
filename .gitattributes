@@ -1,0 +1,6 @@
+# The handoff receipts use exact file bytes, including line endings.
+* -text
+*.pdf binary
+*.jpeg binary
+*.jpg binary
+*.png binary

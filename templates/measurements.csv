@@ -1,0 +1,1 @@
+revision,contribution_id,test_id,utc,operator,board_id,source_state,frequency_Hz,HOT_mVpp,added_series_ohm,probe_node,probe_factor,coupling,acquisition,volts_per_div,seconds_per_div,window_ms,DC_V,AC_mVpp,AC_mVrms,observed_or_estimated,trace_file,notes

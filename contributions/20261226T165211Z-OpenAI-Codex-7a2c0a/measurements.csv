@@ -1,0 +1,13 @@
+revision,contribution_id,test_id,utc,operator,board_id,source_state,frequency_Hz,HOT_mVpp,added_series_ohm,probe_node,probe_factor,coupling,acquisition,volts_per_div,seconds_per_div,window_ms,DC_V,AC_mVpp,AC_mVrms,observed_or_estimated,trace_file,notes
+R001,20261226T165211Z-OpenAI-Codex-7a2c0a,T01-repeat,,student,first rebuild,,,,,B1,,,,,,,4.38,,,reported,,User message after RCA moved from GND to VCC. Source and fitted capacitors unconfirmed.
+R001,20261226T165211Z-OpenAI-Codex-7a2c0a,T01-repeat,,student,first rebuild,,,,,Q1_C,,,,,,,9.01,,,reported,,User message after RCA moved from GND to VCC. Source and fitted capacitors unconfirmed.
+R001,20261226T165211Z-OpenAI-Codex-7a2c0a,T01-repeat,,student,first rebuild,,,,,E1,,,,,,,3.82,,,reported,,User message after RCA moved from GND to VCC. Source and fitted capacitors unconfirmed.
+R001,20261226T165211Z-OpenAI-Codex-7a2c0a,T01-repeat,,student,first rebuild,,,,,EA,,,,,,,0.94,,,reported,,User message after RCA moved from GND to VCC. Source and fitted capacitors unconfirmed.
+R001,20261226T165211Z-OpenAI-Codex-7a2c0a,T01-repeat,,student,first rebuild,,,,,BA,,,,,,,1.56,,,reported,,User message after RCA moved from GND to VCC. Source and fitted capacitors unconfirmed.
+R001,20261226T165211Z-OpenAI-Codex-7a2c0a,T01-repeat,,student,first rebuild,,,,,CA,,,,,,,4.35,,,reported,,User message after RCA moved from GND to VCC. Source and fitted capacitors unconfirmed.
+R001,20261226T165211Z-OpenAI-Codex-7a2c0a,T01-repeat,,student,first rebuild,,,,,EBA,,,,,,,0.84,,,reported,,User message after RCA moved from GND to VCC. Source and fitted capacitors unconfirmed.
+R001,20261226T165211Z-OpenAI-Codex-7a2c0a,T01-repeat,,student,first rebuild,,,,,CB,,,,,,,5.65,,,reported,,User message after RCA moved from GND to VCC. Source and fitted capacitors unconfirmed.
+R001,20261226T165211Z-OpenAI-Codex-7a2c0a,T01-repeat,,student,first rebuild,,,,,EB,,,,,,,0.96,,,reported,,User message after RCA moved from GND to VCC. Source and fitted capacitors unconfirmed.
+R001,20261226T165211Z-OpenAI-Codex-7a2c0a,T01-repeat,,student,first rebuild,,,,,BB,,,,,,,1.56,,,reported,,User message after RCA moved from GND to VCC. Source and fitted capacitors unconfirmed.
+R001,20261226T165211Z-OpenAI-Codex-7a2c0a,T01-repeat,,student,first rebuild,,,,,EBB,,,,,,,0.84,,,reported,,User message after RCA moved from GND to VCC. Source and fitted capacitors unconfirmed.
+R001,20261226T165211Z-OpenAI-Codex-7a2c0a,T01-repeat,,student,first rebuild,,,,,AMP,,,,,,,0,,,reported,,User message after RCA moved from GND to VCC. Source and fitted capacitors unconfirmed.

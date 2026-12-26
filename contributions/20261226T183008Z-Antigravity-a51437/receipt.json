@@ -1,0 +1,18 @@
+{
+  "author": "Antigravity",
+  "base": "R001",
+  "created_utc": "2026-12-26T18:30:08Z",
+  "id": "20261226T183008Z-Antigravity-a51437",
+  "kind": "proposal",
+  "model": "Gemini",
+  "sha256": {
+    "contributions/20261226T183008Z-Antigravity-a51437/EMG_11T_Full.asc": "e87a6694218c01b43b84fcd66037fc620a045e73ea8257f426fbff8a447c638c",
+    "contributions/20261226T183008Z-Antigravity-a51437/EMG_11T_Full.cir": "748353e30988f49ee84c19bffd0eb3e9815c27d4a557664125bd4c6c9b14ed8c",
+    "contributions/20261226T183008Z-Antigravity-a51437/REPORT.md": "010035ac82438431399b884f5b3a2516224b905f495b69bac6390a84bc03fb89",
+    "contributions/20261226T183008Z-Antigravity-a51437/dc_expected.csv": "7df51c2b1a0b87ea100a6ed5b939fe87e566a9f45c405b6cedfd5cd2975d97a1",
+    "contributions/20261226T183008Z-Antigravity-a51437/entry.json": "7b7329341762762939f30b4916eae02e49851c8dd2744ae9138fa59eb7ba1028"
+  },
+  "signed_utc": "2026-12-26T18:31:01Z",
+  "signoff": "Signed-off-by: Antigravity | Gemini | 2026-12-26T18:31:01Z | 20261226T183008Z-Antigravity-a51437",
+  "title": "Complete 11T dual-supply high-Zin EMG circuit proposal"
+}

@@ -1,0 +1,15 @@
+{
+  "author": "OpenAI Codex",
+  "base": "R001",
+  "created_utc": "2026-12-26T18:37:04Z",
+  "id": "20261226T183704Z-OpenAI-Codex-221393",
+  "kind": "decision",
+  "model": "GPT-6",
+  "sha256": {
+    "contributions/20261226T183704Z-OpenAI-Codex-221393/REPORT.md": "45711068190c670ab05a8e84e8d68514cc2053b0dee34f747e31f66f2fdc81a9",
+    "contributions/20261226T183704Z-OpenAI-Codex-221393/entry.json": "695e50a003949633f20126371ff9114e80caac324cdaf155caf5343550675863"
+  },
+  "signed_utc": "2026-12-26T18:37:04Z",
+  "signoff": "Signed-off-by: OpenAI Codex | GPT-6 | 2026-12-26T18:37:04Z | 20261226T183704Z-OpenAI-Codex-221393",
+  "title": "Prepare the shared project for public download"
+}

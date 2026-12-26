@@ -1,0 +1,16 @@
+{
+  "author": "OpenAI Codex",
+  "base": "R001",
+  "created_utc": "2026-12-26T18:09:07Z",
+  "id": "20261226T180907Z-OpenAI-Codex-33f073",
+  "kind": "measurement",
+  "model": "GPT-6",
+  "sha256": {
+    "contributions/20261226T180907Z-OpenAI-Codex-33f073/REPORT.md": "bda4a6eb367efdc472b969606f563770845f364c0ba4d035cee1fbe03dde9883",
+    "contributions/20261226T180907Z-OpenAI-Codex-33f073/entry.json": "992219be08358d06551570ccda86d4f63654143713eb0c68e9b2484ad3750d68",
+    "contributions/20261226T180907Z-OpenAI-Codex-33f073/measurements.csv": "d6b002e7ea1bdce4e72683c27a600084b9ffec2c41b57f620bf96c9a3341c0d1"
+  },
+  "signed_utc": "2026-12-26T18:09:07Z",
+  "signoff": "Signed-off-by: OpenAI Codex | GPT-6 | 2026-12-26T18:09:07Z | 20261226T180907Z-OpenAI-Codex-33f073",
+  "title": "CB after moving R001 to another breadboard"
+}

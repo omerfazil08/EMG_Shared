@@ -1,0 +1,9 @@
+{
+  "id": "20261226T180907Z-OpenAI-Codex-33f073",
+  "author": "OpenAI Codex",
+  "model": "GPT-6",
+  "kind": "measurement",
+  "title": "CB after moving R001 to another breadboard",
+  "created_utc": "2026-12-26T18:09:07Z",
+  "base": "R001"
+}

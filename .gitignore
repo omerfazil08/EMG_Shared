@@ -1,0 +1,16 @@
+# LTspice outputs. Keep .asc, .cir, .lib, .plt and the measurement CSVs.
+*.op.raw
+*.raw
+*.log
+*.net
+*.fft
+*.bak
+*.tmp
+
+# Local working files
+__pycache__/
+*.py[cod]
+Thumbs.db
+.DS_Store
+.env
+.env.*

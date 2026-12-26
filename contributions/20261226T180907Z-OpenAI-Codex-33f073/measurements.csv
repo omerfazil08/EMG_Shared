@@ -1,0 +1,2 @@
+revision,contribution_id,test_id,utc,operator,board_id,source_state,frequency_Hz,HOT_mVpp,added_series_ohm,probe_node,probe_factor,coupling,acquisition,volts_per_div,seconds_per_div,window_ms,DC_V,AC_mVpp,AC_mVrms,observed_or_estimated,trace_file,notes
+R001,20261226T180907Z-OpenAI-Codex-33f073,T01-partial,,student,second rebuild breadboard,,,,,CB,,,,,,,4.56,,,reported,,New breadboard. Only CB reported.

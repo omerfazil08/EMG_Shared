@@ -1,0 +1,9 @@
+{
+  "id": "20261226T165211Z-OpenAI-Codex-7a2c0a",
+  "author": "OpenAI Codex",
+  "model": "GPT-6",
+  "kind": "measurement",
+  "title": "DC check after RCA was moved to VCC",
+  "created_utc": "2026-12-26T16:52:11Z",
+  "base": "R001"
+}

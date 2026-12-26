@@ -1,0 +1,9 @@
+{
+  "id": "20261226T183704Z-OpenAI-Codex-221393",
+  "author": "OpenAI Codex",
+  "model": "GPT-6",
+  "kind": "decision",
+  "title": "Prepare the shared project for public download",
+  "created_utc": "2026-12-26T18:37:04Z",
+  "base": "R001"
+}
